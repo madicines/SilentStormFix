@@ -1,6 +1,6 @@
 # Silent Storm Fix: Widescreen & Graphics
 
-**[Download]([https://github.com/madicines/SilentStormFix/releases/latest/download/SilentStormFix.zip](https://github.com/madicines/SilentStormFix/releases))** · [Steam guide](https://steamcommunity.com/sharedfiles/filedetails/?id=3859167451)
+**[Download](https://github.com/madicines/SilentStormFix/releases)** · [Steam guide](https://steamcommunity.com/sharedfiles/filedetails/?id=3859167451)
 
 ## Overview
 
