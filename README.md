@@ -2,7 +2,7 @@
 
 **[Download / Скачать SilentStormFix.zip](https://github.com/madicines/SilentStormFix/releases/latest/download/SilentStormFix.zip)** · [Releases](https://github.com/madicines/SilentStormFix/releases) · [Steam guide](https://steamcommunity.com/sharedfiles/filedetails/?id=3859167451)
 
-## Overview / Описание
+## Overview
 
 - Widescreen resolutions (Full HD / 2K / 4K) and readable fonts.
 - Borderless fullscreen, easier Alt-Tab and VSync.
@@ -10,19 +10,22 @@
 - Graphics fixes for modern NVIDIA GPUs.
 - Colored class icons beside squad names, including the player character.
 
+## Описание
+
 - Широкоэкранные разрешения Full HD / 2K / 4K и читаемые шрифты.
 - Полноэкранное окно без рамки, удобный Alt-Tab и вертикальная синхронизация.
 - Улучшенные тени, более стабильное освещение стен и меньше мерцания поверхностей.
 - Исправления графики для современных видеокарт NVIDIA.
 - Цветные значки классов рядом с именами в отряде, включая главного героя.
 
-## Installation / Установка
+## Installation
 
 1. Close the game.
 2. Download **SilentStormFix.zip** from [Releases](https://github.com/madicines/SilentStormFix/releases) and extract it. The **Source code** archive is not the installation package.
 3. Open the game folder: Steam → Silent Storm → Manage → Browse local files. Back up an existing **d3d9.dll**, if present.
 4. Copy **d3d9.dll** from the archive into the folder next to **game.exe**.
 
+## Установка
 
 1. Закройте игру.
 2. Скачайте **SilentStormFix.zip** из [Releases](https://github.com/madicines/SilentStormFix/releases) и распакуйте. Архив **Source code** для установки не нужен.
