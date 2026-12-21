@@ -23,6 +23,7 @@
 3. Open the game folder: Steam → Silent Storm → Manage → Browse local files. Back up an existing **d3d9.dll**, if present.
 4. Copy **d3d9.dll** from the archive into the folder next to **game.exe**.
 
+
 1. Закройте игру.
 2. Скачайте **SilentStormFix.zip** из [Releases](https://github.com/madicines/SilentStormFix/releases) и распакуйте. Архив **Source code** для установки не нужен.
 3. Откройте папку игры: Steam → Silent Storm → Управление → Просмотреть локальные файлы. Если там уже есть **d3d9.dll**, сохраните его резервную копию.
