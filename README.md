@@ -7,7 +7,7 @@
 - Widescreen resolutions (Full HD / 2K / 4K) and readable fonts.
 - FPS boost.
 - Borderless fullscreen, easier Alt-Tab and VSync.
-- Improved shadows, more stable wall lighting and less surface flicker.
+- Improved shadows, more stable lighting and less surface flicker.
 - Graphics fixes for modern GPUs.
 - Colored class icons beside squad names.
 - 4GB RAM patch script (**Enable4GB.bat**) and stability fixes for large/destroyed maps.
@@ -17,7 +17,7 @@
 - Широкоэкранные разрешения Full HD / 2K / 4K и читаемые шрифты.
 - Буст FPS.
 - Полноэкранное окно без рамки, удобный Alt-Tab и вертикальная синхронизация.
-- Улучшенные тени, более стабильное освещение стен и меньше мерцания поверхностей.
+- Улучшенные тени, более стабильное освещение и меньше мерцания поверхностей.
 - Исправления графики для современных видеокарт.
 - Цветные значки классов рядом с именами в отряде.
 - Патч, выделяющий игре 4GB RAM (**Enable4GB.bat**) вместо стандартных 2GB. Исправления стабильности на больших картах с разрушениями.
